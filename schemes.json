@@ -1,0 +1,29 @@
+[
+  {
+    "scheme_id": "PMAY",
+    "scheme_name": "Pradhan Mantri Awas Yojana",
+    "conditions": {
+      "age_min": 18,
+      "income_max": 300000,
+      "house_owner": false,
+      "states_allowed": ["Bihar", "UP", "Maharashtra"]
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Residence Proof"
+    ]
+  },
+  {
+    "scheme_id": "UJJWALA",
+    "scheme_name": "Pradhan Mantri Ujjwala Yojana",
+    "conditions": {
+      "gender": "female",
+      "income_max": 250000
+    },
+    "documents": [
+      "Aadhaar Card",
+      "BPL Ration Card"
+    ]
+  }
+]
